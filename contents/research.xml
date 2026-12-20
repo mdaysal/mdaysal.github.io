@@ -292,6 +292,21 @@
 
 	<!-- Working papers -->
   <wp>
+    <id>mental_health</id>
+    <title>Economics of Mental Health</title>
+    <coauthors>Janet Currie</coauthors>
+    <date>November 2026</date>
+    <notes><![CDATA[
+    CESifo WP 13130; IZA DP 19084; NBER WP 36019; RFBerlin DP 299/26.
+    <br> Invited for inclusion in the <b>Handbook of Health Economics</b>
+    ]]></notes>
+    <abstract><![CDATA[
+    This chapter provides an overview of the rapidly evolving economics literature on mental health, focusing on research published since 2015. This literature has grown substantially, reflecting the increased recognition of the prevalence and economic costs of mental illness, declining stigma, and the growing availability of data on mental health. In addition to the economic costs of mental illness, the review focuses on four broad classes of determinants of mental health: endowments, economic resources, education, and trauma. We also examine the determinants and effects of mental health treatment. Finally, we discuss how certain features of mental illness, including its episodic and recurrent nature, pose challenges for the canonical health capital model.
+    ]]></abstract>
+    <doc>Economics_of_Mental_Health.pdf</doc>
+  </wp>
+
+  <wp>
     <id>rto</id>
     <title>Randomized to Opportunity: Measuring Place Effects for Refugee Children</title>
     <coauthors>Joseph J. Doyle Jr., Naeim S. Samandari, Emil A. L. Simonsen, Mircea Trandafir</coauthors>
@@ -308,7 +323,7 @@ Area-level measures of economic opportunity are increasingly used to guide place
     <id>glp</id>
     <title>The Labor Market Impacts of GLP-1s</title>
     <coauthors>Camille Fredrickson, Ida Lykke Kristiansen, Mircea Trandafir, Jonathan Zhang</coauthors>
-    <date>October 2026</date>
+    <date>November 2026</date>
     <notes><![CDATA[
     CESifo WP 12810; IZA DP 18787; NBER WP 35475; RFBerlin DP 191/26.
     <br> Conditionally accepted at the <b>American Economic Review: Insights</b>
@@ -320,6 +335,7 @@ Area-level measures of economic opportunity are increasingly used to guide place
     <media>
       <item outlet="CBS News" date="2026-07-21" featured="yes" url="https://www.cbsnews.com/news/glp1-drugs-worker-sick-leave-study/">GLP-1 drugs linked to 17% drop in worker sick leave, new economic study finds</item>
       <item outlet="The Washington Post" date="2026-07-27" featured="yes" url="https://www.washingtonpost.com/health/2026/07/27/weight-loss-drugs-reduce-some-employee-sick-time-study-finds/">Weight loss drugs reduce some employee sick time, a study finds</item>
+      <item outlet="The Independent" date="2026-07-22" url="https://www.independent.co.uk/news/health/weight-loss-drugs-sick-leave-denmark-us-glp1-b3019800.html">The workforce runs on ... weight loss drugs? Employees on GLP-1s are taking fewer sick days</item>
       <item outlet="The Hill" date="2026-07" url="https://thehill.com/policy/healthcare/5986855-glp-1-drugs-sick-leave-use-reduction-economic-study/">Weight loss drugs could reduce need for long-term sick leave, new study shows</item>
       <item outlet="NewsNation" date="2026-07" url="https://www.newsnationnow.com/health/glp-1-drugs-reduce-sick-leave/">GLP-1 drugs can reduce long-term sick leave by 17%</item>
       <item outlet="HR Brew" date="2026-07" url="https://www.hr-brew.com/stories/employer-glp-1-coverage-sick-leave">Long-term sick leave dropped by 17% for Danish workers on GLP-1s</item>
